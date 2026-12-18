@@ -1,0 +1,19 @@
+title: Daruma
+description: Ein eigenständig verwaltetes Unix-Softwareumfeld auf Basis von macOS.
+lang: de
+url: https://daruma.nijida.de
+baseurl: ""
+project_id: daruma
+
+owner:
+  name: Nijida Studio
+
+remote_theme: Nijida-Studio/nijida-theme@themetest
+
+plugins:
+  - jekyll-remote-theme
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

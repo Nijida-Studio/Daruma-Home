@@ -1,0 +1,12 @@
+de:
+  navigation_label: Daruma-Navigation
+  project_label: Software
+  title: Daruma
+  back_label: Alle Nijida-Seiten
+  menu:
+    - id: overview
+      title: Überblick
+      url: /de/
+    - id: status
+      title: Entwicklungsstand
+      url: /de/#entwicklungsstand
