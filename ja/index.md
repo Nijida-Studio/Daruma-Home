@@ -22,7 +22,7 @@ Darumaのプログラムは、ほかのUnixツールと同じようにターミ�
 {: #name-and-mascot}
 
 {% capture mascot_story %}
-Darumaの名前は、日本のだるまにちなんでいます。願いを込めるときに片方の目を入れ、願いがかなったときにもう片方の目を入れる習わしがあります。[日本政府観光局](https://www.japan.travel/en/sg/story/daruma-history-maebashi-hatsuichi/)
+Darumaという名前は、だるまにちなんでいます。
 
 私たちのだるまの最初の目には、macOSでUnix環境を快適に使いたいという願いを込めています。Darumaの開発が続くかぎり、その願いを追い続けます。開発を重ねるたびに、日々の使い心地をどう良くできるかを考えていきます。
 
