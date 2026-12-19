@@ -7,6 +7,9 @@ de:
     - id: overview
       title: Überblick
       url: /de/
+    - id: name
+      title: Name und Maskottchen
+      url: "/de/#name-and-mascot"
     - id: status
       title: Entwicklungsstand
       url: /de/#entwicklungsstand
@@ -20,6 +23,9 @@ en:
     - id: overview
       title: Overview
       url: /en/
+    - id: name
+      title: Name and mascot
+      url: "/en/#name-and-mascot"
     - id: status
       title: Development status
       url: /en/#development-status
@@ -33,6 +39,9 @@ ja:
     - id: overview
       title: 概要
       url: /ja/
+    - id: name
+      title: 名前とマスコット
+      url: "/ja/#name-and-mascot"
     - id: status
       title: 開発状況
       url: /ja/#development-status

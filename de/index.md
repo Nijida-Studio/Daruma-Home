@@ -21,6 +21,15 @@ sich genauso aus dem Terminal, aus Skripten und aus Build-Abläufen aufrufen
 wie andere Unix-Werkzeuge. Daruma verwaltet die eigene Software und
 Konfiguration und lässt Apple-verwaltete Dateien unberührt.
 
+## Name und Maskottchen
+{: #name-and-mascot}
+
+Der Name Daruma geht auf die japanische Daruma-Figur (だるま) zurück. Einem verbreiteten Brauch zufolge malt man beim Fassen eines Wunsches das erste Auge aus. Geht der Wunsch in Erfüllung, malt man das zweite aus. [Japanische Fremdenverkehrszentrale](https://www.japan.travel/en/sg/story/daruma-history-maebashi-hatsuichi/)
+
+Das erste Auge unseres Darumas steht für den Wunsch nach einer komfortablen Unix-Umgebung auf macOS. Solange wir Daruma weiterentwickeln, verfolgen wir diesen Wunsch weiter. Mit jeder Änderung stellt sich neu, wie Daruma den Alltag angenehmer machen kann.
+
+Das zweite Auge bekommt unser Daruma erst, wenn das Projekt eines Tages in Rente geht.
+
 ## Entwicklungsstand
 
 Daruma befindet sich im Aufbau. Zuerst entsteht eine eigene Umgebung, in
