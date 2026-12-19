@@ -22,13 +22,15 @@ Daruma tools work alongside your other Unix tools in the terminal, in scripts, a
 {: #name-and-mascot}
 
 {% capture mascot_story %}
-Daruma takes its name from the Japanese daruma doll (だるま). In a common custom, you fill in one eye when you make a wish and the other when it comes true. [Japan National Tourism Organization](https://www.japan.travel/en/sg/story/daruma-history-maebashi-hatsuichi/)
+Our mascot **Mirai Yuki** is a daruma (だるま), a traditional Japanese good luck doll that gave our project its name. [One Japanese custom](https://www.japan.travel/en/sg/story/daruma-history-maebashi-hatsuichi/) is to paint in one eye when you make a wish and the other when it comes true.
 
-Our daruma’s first eye stands for our wish to make Unix tools comfortable to use on macOS. We keep working toward that wish for as long as Daruma is in development. Each change gives us another chance to make everyday use a little easier.
+*Mirai* (未来) means “future” and reflects our hopes for Daruma. *Yuki* (雪) means “snow” and echoes her white hair and hood.
 
-Our daruma will get its second eye only if the project retires someday.
+When we painted in Mirai Yuki’s first eye, we made a wish for a comfortable Unix environment on macOS. As long as we keep developing Daruma, we’ll keep finding ways to make everyday work on the Mac a little easier.
+
+That’s why we’ll only paint in her second eye when the project retires.
 {% endcapture %}
-{% include mascot.html story=mascot_story alt="Daruma’s mascot wears a white hood and a terminal prompt earring. One red eye has an apple-shaped pupil. The other eye is blank." %}
+{% include mascot.html story=mascot_story alt="Mirai Yuki, Daruma’s mascot, wears a white hood and a terminal prompt earring. One red eye has an apple-shaped pupil. The other eye is blank." %}
 
 ## Development status
 

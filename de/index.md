@@ -25,13 +25,15 @@ Konfiguration und lässt Apple-verwaltete Dateien unberührt.
 {: #name-and-mascot}
 
 {% capture mascot_story %}
-Der Name Daruma geht auf die japanische Daruma-Figur (だるま) zurück. Einem verbreiteten Brauch zufolge malt man beim Fassen eines Wunsches das erste Auge aus. Geht der Wunsch in Erfüllung, malt man das zweite aus. [Japanische Fremdenverkehrszentrale](https://www.japan.travel/en/sg/story/daruma-history-maebashi-hatsuichi/)
+Unser Maskottchen **Mirai Yuki** ist ein Daruma (だるま), eine traditionelle japanische Glücksfigur, der unser Projekt seinen Namen verdankt. [Nach japanischem Brauch](https://www.japan.travel/en/sg/story/daruma-history-maebashi-hatsuichi/) malt man einem Daruma das erste Auge aus, wenn man sich etwas wünscht. Geht der Wunsch in Erfüllung, malt man das zweite aus.
 
-Das erste Auge unseres Darumas steht für den Wunsch nach einer komfortablen Unix-Umgebung auf macOS. Solange wir Daruma weiterentwickeln, verfolgen wir diesen Wunsch weiter. Mit jeder Änderung stellt sich neu, wie Daruma den Alltag angenehmer machen kann.
+*Mirai* (未来) bedeutet „Zukunft“ und steht für das, was wir mit Daruma noch vorhaben. *Yuki* (雪) bedeutet „Schnee“ und erinnert an ihr weißes Haar und ihre weiße Kapuze.
 
-Das zweite Auge bekommt unser Daruma erst, wenn das Projekt eines Tages in Rente geht.
+Mit Mirai Yukis erstem Auge verbinden wir den Wunsch nach einer komfortablen Unix-Umgebung auf macOS. Solange wir Daruma weiterentwickeln, finden wir immer wieder neue Wege, die tägliche Arbeit auf dem Mac angenehmer zu machen.
+
+Ihr zweites Auge bekommt Mirai Yuki deshalb erst, wenn das Projekt eines Tages in Rente geht.
 {% endcapture %}
-{% include mascot.html story=mascot_story alt="Darumas Maskottchen mit weißer Kapuze, einer Apfelpupille im roten Auge, einem freien Auge und einem Ohrring in Form des Terminalprompts." %}
+{% include mascot.html story=mascot_story alt="Darumas Maskottchen Mirai Yuki mit weißer Kapuze, einer Apfelpupille im roten Auge, einem freien Auge und einem Ohrring in Form des Terminalprompts." %}
 
 ## Entwicklungsstand
 
