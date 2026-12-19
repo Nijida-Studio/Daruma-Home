@@ -10,3 +10,29 @@ de:
     - id: status
       title: Entwicklungsstand
       url: /de/#entwicklungsstand
+
+en:
+  navigation_label: Daruma navigation
+  project_label: Software
+  title: Daruma
+  back_label: All Nijida sites
+  menu:
+    - id: overview
+      title: Overview
+      url: /en/
+    - id: status
+      title: Development status
+      url: /en/#development-status
+
+ja:
+  navigation_label: Darumaナビゲーション
+  project_label: ソフトウェア
+  title: Daruma
+  back_label: Nijida全体メニュー
+  menu:
+    - id: overview
+      title: 概要
+      url: /ja/
+    - id: status
+      title: 開発状況
+      url: /ja/#development-status

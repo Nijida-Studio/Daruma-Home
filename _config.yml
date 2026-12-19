@@ -5,6 +5,14 @@ url: https://daruma.nijida.de
 baseurl: ""
 project_id: daruma
 
+languages:
+  - code: de
+    label: DE
+  - code: en
+    label: EN
+  - code: ja
+    label: 日本語
+
 owner:
   name: Nijida Studio
 

@@ -11,6 +11,7 @@ lang: de
 nav_id: projects
 local_nav_id: overview
 permalink: /de/
+translations: { de: /de/, en: /en/, ja: /ja/ }
 ---
 
 ## In macOS integriert
