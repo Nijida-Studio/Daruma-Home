@@ -1,0 +1,8 @@
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:1.5rem">
+  <img src="{{ '/assets/images/daruma.webp' | relative_url }}" alt="{{ include.alt | escape }}"
+       width="1254" height="1254" loading="lazy"
+       style="width:min(14rem,70%);height:auto;margin:auto">
+  <div style="flex:1 1 24rem;min-width:0" markdown="1">
+{{ include.story }}
+  </div>
+</div>

@@ -21,11 +21,14 @@ Daruma tools work alongside your other Unix tools in the terminal, in scripts, a
 ## Name and mascot
 {: #name-and-mascot}
 
+{% capture mascot_story %}
 Daruma takes its name from the Japanese daruma doll (だるま). In a common custom, you fill in one eye when you make a wish and the other when it comes true. [Japan National Tourism Organization](https://www.japan.travel/en/sg/story/daruma-history-maebashi-hatsuichi/)
 
 Our daruma’s first eye stands for our wish to make Unix tools comfortable to use on macOS. We keep working toward that wish for as long as Daruma is in development. Each change gives us another chance to make everyday use a little easier.
 
 Our daruma will get its second eye only if the project retires someday.
+{% endcapture %}
+{% include mascot.html story=mascot_story alt="Daruma’s mascot wears a white hood and a terminal prompt earring. One red eye has an apple-shaped pupil. The other eye is blank." %}
 
 ## Development status
 

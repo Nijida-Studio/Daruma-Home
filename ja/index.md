@@ -21,11 +21,14 @@ Darumaのプログラムは、ほかのUnixツールと同じようにターミ�
 ## 名前とマスコット
 {: #name-and-mascot}
 
+{% capture mascot_story %}
 Darumaの名前は、日本のだるまにちなんでいます。願いを込めるときに片方の目を入れ、願いがかなったときにもう片方の目を入れる習わしがあります。[日本政府観光局](https://www.japan.travel/en/sg/story/daruma-history-maebashi-hatsuichi/)
 
 私たちのだるまの最初の目には、macOSでUnix環境を快適に使いたいという願いを込めています。Darumaの開発が続くかぎり、その願いを追い続けます。開発を重ねるたびに、日々の使い心地をどう良くできるかを考えていきます。
 
 もう片方の目を入れるのは、いつかこのプロジェクトが役目を終えるときです。
+{% endcapture %}
+{% include mascot.html story=mascot_story alt="白いフードをかぶり、端末のプロンプトをかたどった耳飾りをつけたDarumaのマスコット。赤い目の瞳はリンゴの形で、もう片方の目はまだ白いままです。" %}
 
 ## 開発状況
 {: #development-status}
