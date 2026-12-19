@@ -22,13 +22,13 @@ Darumaのプログラムは、ほかのUnixツールと同じようにターミ�
 {: #name-and-mascot}
 
 {% capture mascot_story %}
-Darumaのマスコットは、だるまの「**ミライ・ユキ**」です。
+Darumaのマスコットは、だるまの「<strong><ruby>未来<rt>みらい</rt>雪<rt>ゆき</rt></ruby></strong>」です。
 
-ミライ・ユキの片方の目には、macOSでUnix環境を快適に使えるようにしたいという願いを込めました。Darumaの開発が続くかぎり、Macでの日々の作業をもっと快適にする方法を探し続けます。
+未来雪の片方の目には、macOSでUnix環境を快適に使えるようにしたいという願いを込めました。Darumaの開発が続くかぎり、Macでの日々の作業をもっと快適にする方法を探し続けます。
 
 もう片方の目を入れるのは、いつかこのプロジェクトが役目を終えるときです。
 {% endcapture %}
-{% include mascot.html story=mascot_story alt="白いフードをかぶり、端末のプロンプトをかたどった耳飾りをつけたDarumaのマスコット「ミライ・ユキ」。赤い目の瞳はリンゴの形で、もう片方の目はまだ白いままです。" %}
+{% include mascot.html story=mascot_story alt="白いフードをかぶり、端末のプロンプトをかたどった耳飾りをつけたDarumaのマスコット「未来雪」。赤い目の瞳はリンゴの形で、もう片方の目はまだ白いままです。" %}
 
 ## 開発状況
 {: #development-status}
